@@ -65,7 +65,7 @@ setup(
     ],
     python_requires=">=3.7",
     install_requires=[
-        "sqlparse==0.4.3",
+        "sqlparse>=0.5.4,<0.6",
         "networkx>=2.4",
         "sqlfluff==2.1.4",
     ],
